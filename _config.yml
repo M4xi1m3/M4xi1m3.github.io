@@ -33,6 +33,17 @@ footer-links:
   reddit: M4xi1m3
   tiplanet: 234248
 
+social:
+  name: M4x1m3
+  links:
+    - https://twitter.com/M4xi1m3
+    - https://github.com/M4xi1m3
+
+twitter:
+  username: M4xi1m3
+  card: summary
+
+logo: images/logo.png
 
 # Enter your Disqus shortname (not your username) to enable commenting on posts
 # You can find your shortname on the Settings page of your Disqus account
@@ -78,6 +89,7 @@ sass:
 plugins:
   - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
   - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
+  - jekyll-seo-tag
 
 # Exclude these files from your production _site
 exclude:
